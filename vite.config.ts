@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // '/' locally and on a custom domain; the GitHub Pages workflow sets BASE_PATH=/mariprotfolio/.
+    base: process.env.BASE_PATH || '/',
     plugins: [
       react(),
       tailwindcss(),

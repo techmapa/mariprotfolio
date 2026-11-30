@@ -58,13 +58,20 @@ To convert to WebP you can use https://squoosh.app or `npx @squoosh/cli --webp a
 
 ## Deploy
 
-Build command `npm run build`, output folder `dist`.
+**Live on GitHub Pages:** https://techmapa.github.io/mariprotfolio/
+
+Every push to `main` rebuilds and publishes the site automatically (`.github/workflows/deploy.yml`).
+One-time setup (already needed once): repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+Progress and errors: the repo's **Actions** tab.
+
+Custom domain later: add it in Settings → Pages, change `BASE_PATH` in the workflow to `/`,
+and update the site address in `index.html`, `public/robots.txt` and `public/sitemap.xml`.
+
+Other hosts (build command `npm run build`, output folder `dist`):
 
 - **Vercel:** import the project from GitHub at vercel.com → it detects Vite → Deploy. Add your domain in Project → Settings → Domains.
 - **Netlify:** "Add new site" → import from GitHub, build command `npm run build`, publish directory `dist`. Or drag the `dist` folder onto app.netlify.com/drop.
 - **Hostinger (shared hosting):** run `npm run build`, then upload everything inside `dist/` to `public_html` with the File Manager or FTP.
-
-After going live, replace `{{SITE_URL}}` and redeploy.
 
 ## SEO checklist
 

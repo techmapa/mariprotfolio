@@ -19,7 +19,11 @@ Not in the repo (on the old PC only): `design-sample/` (3 early HTML mock-ups) a
 
 - Built with React 19 + Vite + TypeScript + Tailwind v4 + Motion + three.js + Lenis + Lucide.
 - `npm run lint` and `npm run build` pass. Pushed to `main` on techmapa/mariprotfolio.
-- Not deployed yet. No domain yet.
+- Deployed with **GitHub Pages** via `.github/workflows/deploy.yml` → https://techmapa.github.io/mariprotfolio/
+  (every push to `main` redeploys; the build uses `BASE_PATH=/mariprotfolio/`, and images go through `withBase()` in `src/lib/asset.ts`).
+- No custom domain yet. Link-preview image `public/images/og-image.jpg` is a capture of the hero.
+- Local testing of the Pages build on Windows Git Bash needs `MSYS_NO_PATHCONV=1 BASE_PATH=/mariprotfolio/ npm run build`
+  (otherwise Git Bash turns `/mariprotfolio/` into a Windows path).
 
 ### Sections (in order)
 Hero → About → Services → Skills → Projects → Creative portfolio → Journey (experience + process) → Contact → Footer.
@@ -71,9 +75,9 @@ Hero → About → Services → Skills → Projects → Creative portfolio → J
 
 ## 4. Open items (to do next)
 
-- [ ] **Domain**: replace `{{SITE_URL}}` in `index.html`, `public/robots.txt`, `public/sitemap.xml`.
-- [ ] **Link preview image**: add `public/images/og-image.jpg` (1200 × 630).
-- [ ] **Deploy**: Vercel / Netlify (import repo, build `npm run build`, output `dist`) or Hostinger (upload `dist/`).
+- [ ] **Custom domain** (optional): add in Settings → Pages, set `BASE_PATH` to `/` in the workflow, update the address in `index.html`, `public/robots.txt`, `public/sitemap.xml`.
+- [x] Link preview image `public/images/og-image.jpg` (hero capture; replace with a designed one if wanted).
+- [x] Deployed on GitHub Pages (Vercel / Netlify / Hostinger still possible, see README).
 - [ ] **More creative work**: posters, Instagram posts, thumbnails, designs (gallery tabs appear automatically when items exist).
 - [ ] **Original 1080 × 1920 realtor reel covers** to replace the low-res crops.
 - [ ] Reel cover typo on Instagram: "**DOAMAIN** HOSTING".

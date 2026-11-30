@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { CREATIVE_CATEGORIES, type CreativeItem } from '../data/creative';
+import { withBase } from '../lib/asset';
 import { Media } from './ui/Media';
 
 interface LightboxProps {
@@ -29,8 +30,8 @@ function Video({ item }: { item: CreativeItem }) {
   }
   return (
     <video
-      src={item.video}
-      poster={item.image}
+      src={withBase(item.video)}
+      poster={withBase(item.image)}
       controls
       autoPlay
       playsInline

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { withBase } from '../../lib/asset';
 
 interface MediaProps {
   src: string;
@@ -29,7 +30,7 @@ export function Media({ src, alt, className = '', fit = 'cover', loading = 'lazy
 
   return (
     <img
-      src={src}
+      src={withBase(src)}
       alt={alt}
       loading={loading}
       decoding="async"

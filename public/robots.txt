@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Replace {{SITE_URL}} with your live domain
-Sitemap: {{SITE_URL}}/sitemap.xml
+# Change to your custom domain later
+Sitemap: https://techmapa.github.io/mariprotfolio/sitemap.xml
