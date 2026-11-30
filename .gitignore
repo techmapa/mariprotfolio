@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local editor/assistant settings
+.claude/
+.vscode/
+*.tsbuildinfo
+
+# Early design mock-ups (not part of the site)
+design-sample/
