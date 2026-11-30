@@ -74,3 +74,7 @@ After going live, replace `{{SITE_URL}}` and redeploy.
 - Create a Google Business Profile for Levito Tech with your city. It matters most for "website developer in Tamil Nadu" searches.
 - Link the site from your Instagram bio (@levito.tech) and LinkedIn.
 - Keep image files small (WebP, under ~200 KB each) so the page loads fast on mobile data.
+
+## Continuing work
+
+See `docs/HANDOFF.md` for all decisions, the current state and open items, and `CLAUDE.md` for project rules.
